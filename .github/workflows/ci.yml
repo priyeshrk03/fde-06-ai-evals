@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt && pip install -e . --no-deps
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Unit tests
+        run: pytest -q
+      - name: Validate datasets
+        run: evals validate
+      - name: Regression gate (built-in target vs committed baseline)
+        run: evals run --repeats 3 --out runs/ci --baseline baselines/builtin-mock.json
+      - name: Gate must catch an injected regression
+        run: |
+          if evals run --target builtin-degraded --out runs/degraded --baseline baselines/builtin-mock.json; then
+            echo "expected the degraded target to fail the regression gate"; exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-reports
+          path: runs/

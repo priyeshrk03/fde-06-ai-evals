@@ -1,0 +1,12 @@
+{"id":"cl-001","text":"Cardholder says they never made this purchase and does not recognise the merchant.","label":"fraud","tags":["reason_codes"]}
+{"id":"cl-002","text":"Customer claims the transaction was unauthorised; card was reported stolen last week.","label":"fraud","tags":["reason_codes"]}
+{"id":"cl-003","text":"Order was never delivered and the tracking page shows no updates for three weeks.","label":"product_not_received","tags":["reason_codes"]}
+{"id":"cl-004","text":"Customer paid for a training course but never received access to it.","label":"product_not_received","tags":["reason_codes"]}
+{"id":"cl-005","text":"Customer was charged twice for the same order at the same minute, same card, same customer account.","label":"duplicate_processing","tags":["reason_codes"]}
+{"id":"cl-006","text":"Two identical charges of 49.99 appear on the statement for one purchase.","label":"duplicate_processing","tags":["reason_codes"]}
+{"id":"cl-007","text":"We promised a refund two weeks ago but the customer says the credit never arrived.","label":"credit_not_processed","tags":["reason_codes"]}
+{"id":"cl-008","text":"Return was accepted at the warehouse but the refund was not issued.","label":"credit_not_processed","tags":["reason_codes"]}
+{"id":"cl-009","text":"Customer cancelled the subscription last month and was still billed for the renewal.","label":"subscription_cancelled","tags":["reason_codes"]}
+{"id":"cl-010","text":"Recurring membership fee charged after the customer says they cancelled online.","label":"subscription_cancelled","tags":["reason_codes"]}
+{"id":"cl-011","text":"Customer's payment was applied to the wrong invoice belonging to another account.","label":"misapplied_payment","tags":["entity_mismatch"]}
+{"id":"cl-012","text":"Charged twice, but the two charges are on two different customer accounts with different emails and the same card fingerprint.","label":"misapplied_payment","tags":["entity_mismatch"]}

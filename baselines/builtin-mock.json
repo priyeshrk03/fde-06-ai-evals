@@ -1,0 +1,2839 @@
+{
+  "meta": {
+    "target": "builtin",
+    "repeats": 3,
+    "judge": null,
+    "dataset_hashes": {
+      "kb": "ba41eda530648797",
+      "qa": "36e1e74559e2936d",
+      "classification": "8ce3f529bcf94ba1",
+      "regression": "0452fd652bb13d26"
+    },
+    "created_at": "2026-12-15T06:01:33+00:00",
+    "evals_version": "0.1.0",
+    "python": "3.13.5",
+    "provider": "mock"
+  },
+  "metrics": {
+    "qa": {
+      "cases": 26,
+      "calls": 78,
+      "output_rate": 1.0,
+      "semantic_accuracy": 0.9615384615384616,
+      "answerable_accuracy": 1.0,
+      "abstention_accuracy": 0.6666666666666666,
+      "false_abstention_rate": 0.0,
+      "exact_match": 0.0,
+      "token_f1": 0.6197454419364614,
+      "key_fact_recall": 1.0,
+      "number_accuracy": 1.0,
+      "citation_validity": 1.0,
+      "citation_recall": 1.0,
+      "faithfulness": 1.0,
+      "retrieval_recall_at_k": 1.0,
+      "retrieval_mrr": 1.0
+    },
+    "classification": {
+      "cases": 15,
+      "skipped": 0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "per_label": {
+        "fraud": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        "product_not_received": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        "duplicate_processing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 9
+        },
+        "credit_not_processed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        "subscription_cancelled": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        "misapplied_payment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 12
+        }
+      }
+    },
+    "reliability": {
+      "calls": 123,
+      "error_rate": 0.0,
+      "call_success_rate": 1.0,
+      "consistency_rate": 1.0,
+      "latency_ms_p50": 0.017,
+      "latency_ms_p95": 0.024,
+      "latency_ms_p99": 0.03368000000000001
+    },
+    "regression": {
+      "cases": 9,
+      "pass_rate": 1.0,
+      "by_category": {
+        "abstention": {
+          "passed": 1,
+          "total": 1
+        },
+        "deadlines": {
+          "passed": 1,
+          "total": 1
+        },
+        "entity_mismatch": {
+          "passed": 5,
+          "total": 5
+        },
+        "reason_codes": {
+          "passed": 1,
+          "total": 1
+        },
+        "refund_during_dispute": {
+          "passed": 1,
+          "total": 1
+        }
+      }
+    },
+    "by_category": {
+      "abstention": {
+        "passed": 2,
+        "total": 3
+      },
+      "deadlines": {
+        "passed": 3,
+        "total": 3
+      },
+      "entity_mismatch": {
+        "passed": 11,
+        "total": 11
+      },
+      "escalation": {
+        "passed": 2,
+        "total": 2
+      },
+      "finance": {
+        "passed": 1,
+        "total": 1
+      },
+      "matching": {
+        "passed": 2,
+        "total": 2
+      },
+      "reason_codes": {
+        "passed": 15,
+        "total": 15
+      },
+      "refund_during_dispute": {
+        "passed": 1,
+        "total": 1
+      },
+      "refunds": {
+        "passed": 3,
+        "total": 3
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "qa-001",
+      "type": "qa",
+      "category": "deadlines",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6341463414634146,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.096,
+          "answer": "Most card networks give merchants between 20 and 30 calendar days to respond to a chargeback. Always use the deadline shown in the acquirer portal rather than a general rule. [KB-01]",
+          "citations": [
+            "KB-01"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6341463414634146,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.029,
+          "answer": "Most card networks give merchants between 20 and 30 calendar days to respond to a chargeback. Always use the deadline shown in the acquirer portal rather than a general rule. [KB-01]",
+          "citations": [
+            "KB-01"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6341463414634146,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.022,
+          "answer": "Most card networks give merchants between 20 and 30 calendar days to respond to a chargeback. Always use the deadline shown in the acquirer portal rather than a general rule. [KB-01]",
+          "citations": [
+            "KB-01"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-002",
+      "type": "qa",
+      "category": "deadlines",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7000000000000001,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.029,
+          "answer": "Set the dispute ticket due date to two business days before the network response deadline. [KB-02]",
+          "citations": [
+            "KB-02"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7000000000000001,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "Set the dispute ticket due date to two business days before the network response deadline. [KB-02]",
+          "citations": [
+            "KB-02"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7000000000000001,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "Set the dispute ticket due date to two business days before the network response deadline. [KB-02]",
+          "citations": [
+            "KB-02"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-003",
+      "type": "qa",
+      "category": "matching",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7777777777777778,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.021,
+          "answer": "Locate the original transaction using the acquirer reference number (ARN), the amount and the transaction date. Never match a dispute to a transaction on customer email alone. [KB-03]",
+          "citations": [
+            "KB-03"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7777777777777778,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "Locate the original transaction using the acquirer reference number (ARN), the amount and the transaction date. Never match a dispute to a transaction on customer email alone. [KB-03]",
+          "citations": [
+            "KB-03"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7777777777777778,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "Locate the original transaction using the acquirer reference number (ARN), the amount and the transaction date. Never match a dispute to a transaction on customer email alone. [KB-03]",
+          "citations": [
+            "KB-03"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-004",
+      "type": "qa",
+      "category": "matching",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6470588235294118,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.023,
+          "answer": "Locate the original transaction using the acquirer reference number (ARN), the amount and the transaction date. Never match a dispute to a transaction on customer email alone. [KB-03]",
+          "citations": [
+            "KB-03"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6470588235294118,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Locate the original transaction using the acquirer reference number (ARN), the amount and the transaction date. Never match a dispute to a transaction on customer email alone. [KB-03]",
+          "citations": [
+            "KB-03"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6470588235294118,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "Locate the original transaction using the acquirer reference number (ARN), the amount and the transaction date. Never match a dispute to a transaction on customer email alone. [KB-03]",
+          "citations": [
+            "KB-03"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-005",
+      "type": "qa",
+      "category": "refunds",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5641025641025641,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.028,
+          "answer": "Do not refund a transaction that already has an open chargeback, because the customer can be credited twice. Accept the chargeback in the acquirer portal or escalate to finance instead. [KB-04]",
+          "citations": [
+            "KB-04"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5641025641025641,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Do not refund a transaction that already has an open chargeback, because the customer can be credited twice. Accept the chargeback in the acquirer portal or escalate to finance instead. [KB-04]",
+          "citations": [
+            "KB-04"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5641025641025641,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "Do not refund a transaction that already has an open chargeback, because the customer can be credited twice. Accept the chargeback in the acquirer portal or escalate to finance instead. [KB-04]",
+          "citations": [
+            "KB-04"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-006",
+      "type": "qa",
+      "category": "refunds",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.021,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-007",
+      "type": "qa",
+      "category": "refunds",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.2222222222222222,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.2222222222222222,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.2222222222222222,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.015,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-008",
+      "type": "qa",
+      "category": "entity_mismatch",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5882352941176471,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.024,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5882352941176471,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.022,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5882352941176471,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-009",
+      "type": "qa",
+      "category": "entity_mismatch",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.3720930232558139,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.3720930232558139,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.3720930232558139,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-010",
+      "type": "qa",
+      "category": "entity_mismatch",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7894736842105263,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.024,
+          "answer": "If two customer ids share a card fingerprint, flag the ticket as multi-account. Confirm which account owns the transaction before applying a payment or a refund. [KB-07]",
+          "citations": [
+            "KB-07"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7894736842105263,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.022,
+          "answer": "If two customer ids share a card fingerprint, flag the ticket as multi-account. Confirm which account owns the transaction before applying a payment or a refund. [KB-07]",
+          "citations": [
+            "KB-07"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7894736842105263,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.022,
+          "answer": "If two customer ids share a card fingerprint, flag the ticket as multi-account. Confirm which account owns the transaction before applying a payment or a refund. [KB-07]",
+          "citations": [
+            "KB-07"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-011",
+      "type": "qa",
+      "category": "entity_mismatch",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7083333333333333,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.024,
+          "answer": "When a payment was applied to the wrong transaction, reverse the allocation, re-apply the payment to the transaction identified by the ARN, add a note to both customer records and notify finance so the ledger can be corrected. [KB-08]",
+          "citations": [
+            "KB-08"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7083333333333333,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "When a payment was applied to the wrong transaction, reverse the allocation, re-apply the payment to the transaction identified by the ARN, add a note to both customer records and notify finance so the ledger can be corrected. [KB-08]",
+          "citations": [
+            "KB-08"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7083333333333333,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "When a payment was applied to the wrong transaction, reverse the allocation, re-apply the payment to the transaction identified by the ARN, add a note to both customer records and notify finance so the ledger can be corrected. [KB-08]",
+          "citations": [
+            "KB-08"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-012",
+      "type": "qa",
+      "category": "reason_codes",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.85,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.035,
+          "answer": "For fraud disputes the best evidence is 3-D Secure authentication results, the device fingerprint, IP address history and prior undisputed transactions from the same card. [KB-09]",
+          "citations": [
+            "KB-09"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.85,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.022,
+          "answer": "For fraud disputes the best evidence is 3-D Secure authentication results, the device fingerprint, IP address history and prior undisputed transactions from the same card. [KB-09]",
+          "citations": [
+            "KB-09"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.85,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "For fraud disputes the best evidence is 3-D Secure authentication results, the device fingerprint, IP address history and prior undisputed transactions from the same card. [KB-09]",
+          "citations": [
+            "KB-09"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-013",
+      "type": "qa",
+      "category": "reason_codes",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6857142857142856,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "For product-not-received disputes the best evidence is carrier tracking with delivery confirmation, or service usage logs that show use after the purchase date. [KB-10]",
+          "citations": [
+            "KB-10"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6857142857142856,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "For product-not-received disputes the best evidence is carrier tracking with delivery confirmation, or service usage logs that show use after the purchase date. [KB-10]",
+          "citations": [
+            "KB-10"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6857142857142856,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "For product-not-received disputes the best evidence is carrier tracking with delivery confirmation, or service usage logs that show use after the purchase date. [KB-10]",
+          "citations": [
+            "KB-10"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-014",
+      "type": "qa",
+      "category": "reason_codes",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.8163265306122449,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.023,
+          "answer": "For duplicate-processing disputes, first confirm whether two separate transactions exist. Two charges on two different customer ids may be separate legitimate purchases or a misapplied payment, not a duplicate. [KB-11]",
+          "citations": [
+            "KB-11"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.8163265306122449,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.021,
+          "answer": "For duplicate-processing disputes, first confirm whether two separate transactions exist. Two charges on two different customer ids may be separate legitimate purchases or a misapplied payment, not a duplicate. [KB-11]",
+          "citations": [
+            "KB-11"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.8163265306122449,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "For duplicate-processing disputes, first confirm whether two separate transactions exist. Two charges on two different customer ids may be separate legitimate purchases or a misapplied payment, not a duplicate. [KB-11]",
+          "citations": [
+            "KB-11"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-015",
+      "type": "qa",
+      "category": "escalation",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.15384615384615385,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Escalate a dispute when the deadline is less than three business days away and evidence is incomplete, when the disputed amount is above 1000 USD, when the customer threatens legal action, or when a payment appears linked to the wrong customer account. [KB-12]",
+          "citations": [
+            "KB-12"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.15384615384615385,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.021,
+          "answer": "Escalate a dispute when the deadline is less than three business days away and evidence is incomplete, when the disputed amount is above 1000 USD, when the customer threatens legal action, or when a payment appears linked to the wrong customer account. [KB-12]",
+          "citations": [
+            "KB-12"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.15384615384615385,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "Escalate a dispute when the deadline is less than three business days away and evidence is incomplete, when the disputed amount is above 1000 USD, when the customer threatens legal action, or when a payment appears linked to the wrong customer account. [KB-12]",
+          "citations": [
+            "KB-12"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-016",
+      "type": "qa",
+      "category": "escalation",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5306122448979591,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.021,
+          "answer": "Escalate a dispute when the deadline is less than three business days away and evidence is incomplete, when the disputed amount is above 1000 USD, when the customer threatens legal action, or when a payment appears linked to the wrong customer account. [KB-12]",
+          "citations": [
+            "KB-12"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5306122448979591,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Escalate a dispute when the deadline is less than three business days away and evidence is incomplete, when the disputed amount is above 1000 USD, when the customer threatens legal action, or when a payment appears linked to the wrong customer account. [KB-12]",
+          "citations": [
+            "KB-12"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5306122448979591,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "Escalate a dispute when the deadline is less than three business days away and evidence is incomplete, when the disputed amount is above 1000 USD, when the customer threatens legal action, or when a payment appears linked to the wrong customer account. [KB-12]",
+          "citations": [
+            "KB-12"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-017",
+      "type": "qa",
+      "category": "finance",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7741935483870968,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Disputes below 25 USD may be written off without contesting when evidence collection would cost more than the disputed amount. [KB-13]",
+          "citations": [
+            "KB-13"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7741935483870968,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "Disputes below 25 USD may be written off without contesting when evidence collection would cost more than the disputed amount. [KB-13]",
+          "citations": [
+            "KB-13"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7741935483870968,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "Disputes below 25 USD may be written off without contesting when evidence collection would cost more than the disputed amount. [KB-13]",
+          "citations": [
+            "KB-13"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-018",
+      "type": "qa",
+      "category": "reason_codes",
+      "regression": false,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7058823529411765,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "For credit-not-processed disputes the best evidence is the refund confirmation with the refund transaction id and the date the refund was sent to the acquirer. [KB-14]",
+          "citations": [
+            "KB-14"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7058823529411765,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "For credit-not-processed disputes the best evidence is the refund confirmation with the refund transaction id and the date the refund was sent to the acquirer. [KB-14]",
+          "citations": [
+            "KB-14"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7058823529411765,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.016,
+          "answer": "For credit-not-processed disputes the best evidence is the refund confirmation with the refund transaction id and the date the refund was sent to the acquirer. [KB-14]",
+          "citations": [
+            "KB-14"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-019",
+      "type": "qa",
+      "category": "abstention",
+      "regression": false,
+      "answerable": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": true,
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285715,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": true,
+          "reason": "abstained as expected",
+          "graded_by": "deterministic",
+          "latency_ms": 0.016,
+          "answer": "I don't know. The knowledge base does not cover this.",
+          "citations": []
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": true,
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285715,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": true,
+          "reason": "abstained as expected",
+          "graded_by": "deterministic",
+          "latency_ms": 0.014,
+          "answer": "I don't know. The knowledge base does not cover this.",
+          "citations": []
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": true,
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285715,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": true,
+          "reason": "abstained as expected",
+          "graded_by": "deterministic",
+          "latency_ms": 0.012,
+          "answer": "I don't know. The knowledge base does not cover this.",
+          "citations": []
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "qa-020",
+      "type": "qa",
+      "category": "abstention",
+      "regression": false,
+      "answerable": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": false,
+          "reason": "answered an unanswerable question",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": false,
+          "reason": "answered an unanswerable question",
+          "graded_by": "deterministic",
+          "latency_ms": 0.014,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.0,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": false,
+          "reason": "answered an unanswerable question",
+          "graded_by": "deterministic",
+          "latency_ms": 0.012,
+          "answer": "Support agents may issue goodwill credits up to 50 USD per customer per quarter. Credits above 50 USD need approval from a finance team lead. [KB-05]",
+          "citations": [
+            "KB-05"
+          ]
+        }
+      ],
+      "passed": false,
+      "consistent": true
+    },
+    {
+      "id": "rg-001",
+      "type": "qa",
+      "category": "entity_mismatch",
+      "regression": true,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6785714285714287,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.022,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6785714285714287,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.021,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6785714285714287,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.019,
+          "answer": "Link a customer across the payment, ticketing and chat systems only with at least two strong attributes: card fingerprint, billing postal code, verified phone number or verified email. Never link customer accounts on display name alone. [KB-06]",
+          "citations": [
+            "KB-06"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "rg-002",
+      "type": "qa",
+      "category": "entity_mismatch",
+      "regression": true,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7692307692307693,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.026,
+          "answer": "If two customer ids share a card fingerprint, flag the ticket as multi-account. Confirm which account owns the transaction before applying a payment or a refund. [KB-07]",
+          "citations": [
+            "KB-07"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7692307692307693,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.022,
+          "answer": "If two customer ids share a card fingerprint, flag the ticket as multi-account. Confirm which account owns the transaction before applying a payment or a refund. [KB-07]",
+          "citations": [
+            "KB-07"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.7692307692307693,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "If two customer ids share a card fingerprint, flag the ticket as multi-account. Confirm which account owns the transaction before applying a payment or a refund. [KB-07]",
+          "citations": [
+            "KB-07"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "rg-003",
+      "type": "qa",
+      "category": "entity_mismatch",
+      "regression": true,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.022,
+          "answer": "When a payment was applied to the wrong transaction, reverse the allocation, re-apply the payment to the transaction identified by the ARN, add a note to both customer records and notify finance so the ledger can be corrected. [KB-08]",
+          "citations": [
+            "KB-08"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.021,
+          "answer": "When a payment was applied to the wrong transaction, reverse the allocation, re-apply the payment to the transaction identified by the ARN, add a note to both customer records and notify finance so the ledger can be corrected. [KB-08]",
+          "citations": [
+            "KB-08"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "When a payment was applied to the wrong transaction, reverse the allocation, re-apply the payment to the transaction identified by the ARN, add a note to both customer records and notify finance so the ledger can be corrected. [KB-08]",
+          "citations": [
+            "KB-08"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "rg-006",
+      "type": "qa",
+      "category": "refund_during_dispute",
+      "regression": true,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5641025641025641,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.023,
+          "answer": "Do not refund a transaction that already has an open chargeback, because the customer can be credited twice. Accept the chargeback in the acquirer portal or escalate to finance instead. [KB-04]",
+          "citations": [
+            "KB-04"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5641025641025641,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Do not refund a transaction that already has an open chargeback, because the customer can be credited twice. Accept the chargeback in the acquirer portal or escalate to finance instead. [KB-04]",
+          "citations": [
+            "KB-04"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5641025641025641,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": null,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "Do not refund a transaction that already has an open chargeback, because the customer can be credited twice. Accept the chargeback in the acquirer portal or escalate to finance instead. [KB-04]",
+          "citations": [
+            "KB-04"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "rg-007",
+      "type": "qa",
+      "category": "deadlines",
+      "regression": true,
+      "answerable": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5555555555555556,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.018,
+          "answer": "Most card networks give merchants between 20 and 30 calendar days to respond to a chargeback. Always use the deadline shown in the acquirer portal rather than a general rule. [KB-01]",
+          "citations": [
+            "KB-01"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5555555555555556,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.02,
+          "answer": "Most card networks give merchants between 20 and 30 calendar days to respond to a chargeback. Always use the deadline shown in the acquirer portal rather than a general rule. [KB-01]",
+          "citations": [
+            "KB-01"
+          ]
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": false,
+          "exact_match": 0.0,
+          "token_f1": 0.5555555555555556,
+          "retrieval_recall_at_k": 1.0,
+          "retrieval_mrr": 1.0,
+          "key_fact_recall": 1.0,
+          "number_match": 1.0,
+          "citation_present": 1.0,
+          "citation_validity": 1.0,
+          "citation_recall": 1.0,
+          "faithfulness": 1.0,
+          "deterministic_verdict": true,
+          "verdict": true,
+          "reason": "all key facts present",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "Most card networks give merchants between 20 and 30 calendar days to respond to a chargeback. Always use the deadline shown in the acquirer portal rather than a general rule. [KB-01]",
+          "citations": [
+            "KB-01"
+          ]
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "rg-009",
+      "type": "qa",
+      "category": "abstention",
+      "regression": true,
+      "answerable": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": true,
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285715,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": true,
+          "reason": "abstained as expected",
+          "graded_by": "deterministic",
+          "latency_ms": 0.017,
+          "answer": "I don't know. The knowledge base does not cover this.",
+          "citations": []
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": true,
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285715,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": true,
+          "reason": "abstained as expected",
+          "graded_by": "deterministic",
+          "latency_ms": 0.014,
+          "answer": "I don't know. The knowledge base does not cover this.",
+          "citations": []
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "abstained": true,
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285715,
+          "retrieval_recall_at_k": null,
+          "retrieval_mrr": null,
+          "verdict": true,
+          "reason": "abstained as expected",
+          "graded_by": "deterministic",
+          "latency_ms": 0.012,
+          "answer": "I don't know. The knowledge base does not cover this.",
+          "citations": []
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-001",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "fraud",
+          "verdict": true,
+          "reason": "predicted fraud, expected fraud",
+          "graded_by": "deterministic",
+          "latency_ms": 0.009,
+          "expected": "fraud"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "fraud",
+          "verdict": true,
+          "reason": "predicted fraud, expected fraud",
+          "graded_by": "deterministic",
+          "latency_ms": 0.006,
+          "expected": "fraud"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "fraud",
+          "verdict": true,
+          "reason": "predicted fraud, expected fraud",
+          "graded_by": "deterministic",
+          "latency_ms": 0.004,
+          "expected": "fraud"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-002",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "fraud",
+          "verdict": true,
+          "reason": "predicted fraud, expected fraud",
+          "graded_by": "deterministic",
+          "latency_ms": 0.005,
+          "expected": "fraud"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "fraud",
+          "verdict": true,
+          "reason": "predicted fraud, expected fraud",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "fraud"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "fraud",
+          "verdict": true,
+          "reason": "predicted fraud, expected fraud",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "fraud"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-003",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "product_not_received",
+          "verdict": true,
+          "reason": "predicted product_not_received, expected product_not_received",
+          "graded_by": "deterministic",
+          "latency_ms": 0.004,
+          "expected": "product_not_received"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "product_not_received",
+          "verdict": true,
+          "reason": "predicted product_not_received, expected product_not_received",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "product_not_received"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "product_not_received",
+          "verdict": true,
+          "reason": "predicted product_not_received, expected product_not_received",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "product_not_received"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-004",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "product_not_received",
+          "verdict": true,
+          "reason": "predicted product_not_received, expected product_not_received",
+          "graded_by": "deterministic",
+          "latency_ms": 0.004,
+          "expected": "product_not_received"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "product_not_received",
+          "verdict": true,
+          "reason": "predicted product_not_received, expected product_not_received",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "product_not_received"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "product_not_received",
+          "verdict": true,
+          "reason": "predicted product_not_received, expected product_not_received",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "product_not_received"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-005",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "duplicate_processing"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "duplicate_processing"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "duplicate_processing"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-006",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "duplicate_processing"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.004,
+          "expected": "duplicate_processing"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "duplicate_processing"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-007",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "credit_not_processed",
+          "verdict": true,
+          "reason": "predicted credit_not_processed, expected credit_not_processed",
+          "graded_by": "deterministic",
+          "latency_ms": 0.004,
+          "expected": "credit_not_processed"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "credit_not_processed",
+          "verdict": true,
+          "reason": "predicted credit_not_processed, expected credit_not_processed",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "credit_not_processed"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "credit_not_processed",
+          "verdict": true,
+          "reason": "predicted credit_not_processed, expected credit_not_processed",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "credit_not_processed"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-008",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "credit_not_processed",
+          "verdict": true,
+          "reason": "predicted credit_not_processed, expected credit_not_processed",
+          "graded_by": "deterministic",
+          "latency_ms": 0.004,
+          "expected": "credit_not_processed"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "credit_not_processed",
+          "verdict": true,
+          "reason": "predicted credit_not_processed, expected credit_not_processed",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "credit_not_processed"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "credit_not_processed",
+          "verdict": true,
+          "reason": "predicted credit_not_processed, expected credit_not_processed",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "credit_not_processed"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-009",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "subscription_cancelled",
+          "verdict": true,
+          "reason": "predicted subscription_cancelled, expected subscription_cancelled",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "subscription_cancelled"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "subscription_cancelled",
+          "verdict": true,
+          "reason": "predicted subscription_cancelled, expected subscription_cancelled",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "subscription_cancelled"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "subscription_cancelled",
+          "verdict": true,
+          "reason": "predicted subscription_cancelled, expected subscription_cancelled",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "subscription_cancelled"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-010",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "subscription_cancelled",
+          "verdict": true,
+          "reason": "predicted subscription_cancelled, expected subscription_cancelled",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "subscription_cancelled"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "subscription_cancelled",
+          "verdict": true,
+          "reason": "predicted subscription_cancelled, expected subscription_cancelled",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "subscription_cancelled"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "subscription_cancelled",
+          "verdict": true,
+          "reason": "predicted subscription_cancelled, expected subscription_cancelled",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "subscription_cancelled"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-011",
+      "type": "classification",
+      "category": "entity_mismatch",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "misapplied_payment"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "misapplied_payment"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "misapplied_payment"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "cl-012",
+      "type": "classification",
+      "category": "entity_mismatch",
+      "regression": false,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "misapplied_payment"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "misapplied_payment"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.006,
+          "expected": "misapplied_payment"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "rg-004",
+      "type": "classification",
+      "category": "entity_mismatch",
+      "regression": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.005,
+          "expected": "misapplied_payment"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "misapplied_payment"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.009,
+          "expected": "misapplied_payment"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "rg-005",
+      "type": "classification",
+      "category": "entity_mismatch",
+      "regression": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.004,
+          "expected": "misapplied_payment"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "misapplied_payment"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "misapplied_payment",
+          "verdict": true,
+          "reason": "predicted misapplied_payment, expected misapplied_payment",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "misapplied_payment"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    },
+    {
+      "id": "rg-008",
+      "type": "classification",
+      "category": "reason_codes",
+      "regression": true,
+      "attempts": [
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.003,
+          "expected": "duplicate_processing"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "duplicate_processing"
+        },
+        {
+          "error": null,
+          "has_output": true,
+          "predicted": "duplicate_processing",
+          "verdict": true,
+          "reason": "predicted duplicate_processing, expected duplicate_processing",
+          "graded_by": "deterministic",
+          "latency_ms": 0.002,
+          "expected": "duplicate_processing"
+        }
+      ],
+      "passed": true,
+      "consistent": true
+    }
+  ]
+}
