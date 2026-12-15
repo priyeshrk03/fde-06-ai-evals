@@ -84,7 +84,7 @@ evals run --target http --url http://localhost:8000/query --header "X-API-Key: d
 
 ## Measured results (local run, mock provider, Python 3.13)
 
-All numbers below come from the commands shown, run on 2026-12-15 against the ILLUSTRATIVE datasets (26 QA cases including 7 regression QA cases; 17 classification cases including 3 regression cases). Full reports are in [`reports/`](reports/).
+All numbers below come from the commands shown, run on 2026-12-15 against the ILLUSTRATIVE datasets (26 QA cases including 6 regression QA cases; 15 classification cases including 3 regression cases). Full reports are in [`reports/`](reports/).
 
 | Command | semantic_accuracy (QA) | output_rate | classification accuracy | regression pass rate | error rate | consistency | exit |
 |---|---|---|---|---|---|---|---|
@@ -113,7 +113,7 @@ Unit tests: `pytest -q` gives **42 passed** (local run). They cover grader corre
 
 ## Limitations
 
-- The datasets are small (14 passages, 26 QA, 17 classification cases) and written by me. They demonstrate the method; they say nothing statistically about any real system.
+- The datasets are small (14 passages, 26 QA, 15 classification cases) and written by me. They demonstrate the method; they say nothing statistically about any real system.
 - Key-fact matching is lexical. A correct paraphrase with different words fails the deterministic grader. The optional LLM judge addresses this but brings its own bias, and it has not been exercised against a live model here.
 - Faithfulness is a word-overlap heuristic, not entailment checking.
 - The LLM adapters are tested only with mocked HTTP. Default model names may need updating.
